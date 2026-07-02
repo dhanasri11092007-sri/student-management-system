@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+.container {
+    width: 350px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkblue;
+}
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 30px;
+}
+#studentList {
+    width: 350px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+#studentList p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+#clearBtn {
+    background: #dc3545;
+    margin-left: 10px;
+}
+
+#clearBtn:hover {
+    background: #c82333;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
+#studentCount {
+    text-align: center;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 15px;
+}
+.container h2 {
+    margin-bottom: 20px;
+    color: #28a745;
+}
+
+
